@@ -1,0 +1,18 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist/types",
+    "jsx": "react-jsx",
+    "noEmit": true
+  },
+  "references": [
+    { "path": "../packages/core" },
+    { "path": "../packages/server" },
+    { "path": "../packages/react" },
+    { "path": "../packages/vue" },
+    { "path": "../packages/svelte" }
+  ],
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

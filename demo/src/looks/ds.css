@@ -1,0 +1,27 @@
+/* joseli.to design-system look for <verify-element>, used by the demo site. Reads the DS tokens when the page loads them. */
+:where(verify-element){--ve-font:var(--font-body,"CMU Sans Serif",system-ui,sans-serif);--ve-font-mono:var(--font-mono,"CMU Typewriter Text",ui-monospace,monospace);--ve-bg:var(--surface-card,#FBF9F4);--ve-fg:var(--text-1,#111);--ve-muted:var(--text-3,#5A5650);--ve-border:var(--border-strong,#111);--ve-border-width:var(--border-width,2px);--ve-radius:var(--radius,0);--ve-accent:var(--project-ink,var(--link,#0000EE));--ve-on-accent:var(--project-ink-contrast,var(--text-inverse,#fff));--ve-focus:var(--focus-ring,#0000EE);--ve-error:var(--status-error,#9E1200);--ve-ok:var(--status-ok,#1B5E20);--ve-shadow:4px 4px 0 var(--shadow-color,#111);--ve-gap:var(--space-6,14px);--ve-pad:var(--box-pad,12px);--ve-font-size:var(--text-body,15px);--ve-label-size:var(--text-meta,11.5px);color:var(--ve-fg);font:var(--ve-font-size)/1.45 var(--ve-font)}
+:where(verify-element .ve-card){background:var(--ve-bg);border:var(--ve-border-width) solid var(--ve-border);box-shadow:var(--ve-shadow);padding:var(--ve-pad);max-width:420px}
+:where(verify-element .ve-form){display:grid;gap:var(--ve-gap)}
+:where(verify-element .ve-field){display:grid;gap:6px}
+:where(verify-element fieldset.ve-field){border:0;margin:0;padding:0;min-width:0}
+:where(verify-element .ve-legend){padding:0;margin-bottom:6px}
+:where(verify-element .ve-label,verify-element .ve-legend){font:700 var(--ve-label-size)/1.2 var(--ve-font-mono);letter-spacing:.08em;text-transform:uppercase}
+:where(verify-element .ve-input,verify-element .ve-select){appearance:none;background:var(--ve-bg);border:var(--ve-border-width) solid var(--ve-border);border-radius:var(--ve-radius);color:var(--ve-fg);font:inherit;padding:10px 12px;width:100%;box-sizing:border-box}
+:where(verify-element .ve-input:focus,verify-element .ve-select:focus,verify-element .ve-button:focus-visible,verify-element .ve-segment:focus-within){outline:3px solid var(--ve-focus);outline-offset:2px}
+:where(verify-element .ve-input[aria-invalid="true"]){border-color:var(--ve-error)}
+:where(verify-element .ve-row){display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+:where(verify-element .ve-segments){border:var(--ve-border-width) solid var(--ve-border);display:flex;width:max-content;max-width:100%}
+:where(verify-element .ve-segment){display:grid}
+:where(verify-element .ve-segment input){position:absolute;opacity:0}
+:where(verify-element .ve-segment span){padding:8px 12px;border-right:var(--ve-border-width) solid var(--ve-border);cursor:pointer}
+:where(verify-element .ve-segment:last-child span){border-right:0}
+:where(verify-element .ve-segment input:checked + span){background:var(--ve-accent);color:var(--ve-on-accent)}
+:where(verify-element .ve-button){border:var(--ve-border-width) solid var(--ve-border);border-radius:var(--ve-radius);font:700 var(--ve-label-size)/1.2 var(--ve-font-mono);letter-spacing:.08em;text-transform:uppercase;padding:10px 12px;background:var(--ve-bg);color:var(--ve-fg);cursor:pointer}
+:where(verify-element .ve-button-primary){background:var(--ve-accent);color:var(--ve-on-accent);box-shadow:var(--ve-shadow)}
+:where(verify-element .ve-button-primary:active){transform:translate(2px,2px);box-shadow:2px 2px 0 var(--shadow-color,#111)}
+:where(verify-element .ve-button:disabled){opacity:.55;cursor:not-allowed}
+:where(verify-element .ve-error){color:var(--ve-error);margin:0}
+:where(verify-element .ve-muted){color:var(--ve-muted);margin:0}
+:where(verify-element .ve-success){color:var(--ve-ok);margin:0;font-weight:700}
+:where(verify-element .ve-code){font-family:var(--ve-font-mono);letter-spacing:.35em}
+@media (prefers-reduced-motion:reduce){:where(verify-element .ve-button-primary:active){transform:none}}

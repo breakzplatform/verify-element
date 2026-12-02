@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>verify-element demo</title>
+    <link rel="stylesheet" href="./assets/ds/fonts.css">
+    <link rel="stylesheet" href="./assets/ds/colors.css">
+    <link rel="stylesheet" href="./assets/ds/dark.css">
+    <link rel="stylesheet" href="./assets/ds/terminal.css">
+    <link rel="stylesheet" href="./assets/ds/typography.css">
+    <link rel="stylesheet" href="./assets/ds/borders.css">
+    <link rel="stylesheet" href="./assets/ds/spacing.css">
+    <link rel="stylesheet" href="./assets/looks/ds.css">
+    <link rel="stylesheet" href="./assets/site.css">
+  </head>
+  <body>
+    <main>
+      <h1>verify-element</h1>
+      <nav class="demo-links"><a href="./">Vanilla</a><a href="./react/">React</a><a href="./vue/">Vue</a><a href="./svelte/">Svelte</a></nav>
+      <div class="demo-toolbar"><button data-lang data-lang="pt-BR">pt-BR</button><button data-theme-toggle>light</button></div>
+      <p class="demo-banner">Mock mode: no SMS is sent. Code: 123456. Use 111111 for expired, 000000 for invalid code, a number ending in 0000 for blocked, or resend three times within 60s for rate_limited.</p>
+      <verify-element channels="sms whatsapp email" lang="pt-BR"></verify-element>
+      <pre data-output>{}</pre>
+    </main>
+    <script type="module" src="./assets/vanilla.js"></script>
+  </body>
+</html>

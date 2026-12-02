@@ -1,0 +1,35 @@
+{
+  "name": "@verify-element/svelte",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "peerDependencies": {
+    "svelte": ">=5"
+  },
+  "dependencies": {
+    "@verify-element/core": "0.1.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "svelte": "./src/VerifyElement.svelte",
+      "default": "./dist/index.js"
+    },
+    "./VerifyElement.svelte": {
+      "svelte": "./src/VerifyElement.svelte",
+      "default": "./src/VerifyElement.svelte"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.test.*",
+    "src/VerifyElement.svelte",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false && tsc -p tsconfig.test.json --pretty false"
+  }
+}

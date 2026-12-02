@@ -1,0 +1,55 @@
+@import "./assets/ds/fonts.css";
+@import "./assets/ds/colors.css";
+@import "./assets/ds/dark.css";
+@import "./assets/ds/terminal.css";
+@import "./assets/ds/typography.css";
+@import "./assets/ds/borders.css";
+@import "./assets/ds/spacing.css";
+
+body {
+  margin: 0;
+  background: var(--surface-page);
+  color: var(--text-1);
+  font: var(--type-compact);
+}
+
+main {
+  max-width: 760px;
+  padding: var(--page-pad-top) var(--page-pad-x) var(--page-pad-bottom);
+  display: grid;
+  gap: var(--space-8);
+}
+
+h1 {
+  font: var(--type-display);
+  margin: 0;
+}
+
+a {
+  color: var(--link);
+}
+
+.demo-toolbar,
+.demo-links {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.demo-banner,
+pre {
+  border: var(--border);
+  background: var(--surface-card);
+  padding: var(--box-pad);
+  box-shadow: 4px 4px 0 var(--shadow-color);
+}
+
+.demo-toolbar button {
+  border: var(--border);
+  background: var(--surface-card);
+  color: var(--text-1);
+  font: var(--type-label);
+  letter-spacing: var(--tracking-meta);
+  text-transform: uppercase;
+  padding: 10px 12px;
+}
