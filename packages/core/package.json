@@ -41,5 +41,17 @@
     "libphonenumber-js": {
       "optional": true
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/breakzplatform/verify-element.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/breakzplatform/verify-element#readme",
+  "bugs": {
+    "url": "https://github.com/breakzplatform/verify-element/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

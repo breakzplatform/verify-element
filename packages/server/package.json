@@ -23,5 +23,17 @@
   "scripts": {
     "build": "tsc -b",
     "typecheck": "tsc -b --pretty false && tsc -p tsconfig.test.json --pretty false"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/breakzplatform/verify-element.git",
+    "directory": "packages/server"
+  },
+  "homepage": "https://github.com/breakzplatform/verify-element#readme",
+  "bugs": {
+    "url": "https://github.com/breakzplatform/verify-element/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
